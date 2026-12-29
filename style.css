@@ -1,0 +1,158 @@
+/* Change the site's colors here */
+:root {
+  --background: #fbf0e2;
+  --text: #2b1d1b;
+  --muted: #654b44;
+  --accent: #7c2d3b;
+  --accent-dark: #4f1823;
+  --on-accent: #fff6ea;
+  --line: #dcc4ab;
+  --photo-corners: 20px;
+  --serif: 'Newsreader', Georgia, serif;
+  --sans: 'Instrument Sans', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 19px/1.5 var(--serif);
+}
+
+h1, h2, h3, p, ul { margin: 0; }
+img { display: block; max-width: 100%; }
+
+a {
+  color: var(--accent);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+a:hover { color: var(--accent-dark); text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.page {
+  max-width: 1088px;
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 64px) 24px 40px;
+}
+
+/* Name, bio, links and photo */
+.intro {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  align-items: flex-end;
+  gap: 28px 48px;
+  padding-bottom: 48px;
+}
+.intro-text {
+  flex: 1 1 340px;
+  min-width: 0;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+h1 {
+  font-size: clamp(36px, 3.75vw, 48px);
+  line-height: 1.12;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.intro p { text-wrap: pretty; }
+.photo {
+  flex: none;
+  width: clamp(120px, 20vw, 208px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--photo-corners);
+}
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 24px;
+  font: 500 16px/1.5 var(--sans);
+}
+.contact a { padding: 10px 0; }
+.contact .button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--on-accent);
+  text-decoration: none;
+}
+.contact .button:hover { background: var(--accent-dark); }
+
+/* Tabs. Without JavaScript, every section shows under its own heading. */
+.tabs { display: none; }
+.js .tabs {
+  display: flex;
+  gap: clamp(14px, 3vw, 40px);
+  border-bottom: 1px solid var(--text);
+}
+.tabs button {
+  min-height: 48px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 4px solid transparent;
+  background: none;
+  color: var(--muted);
+  font: 500 clamp(16px, 1.8vw, 22px)/1.5 var(--serif);
+  cursor: pointer;
+}
+.tabs button:hover { color: var(--accent); }
+.tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+.section-title { padding-top: 32px; font-size: 28px; font-weight: 500; }
+.js .section-title { display: none; }
+.js .panel { min-height: 416px; }
+.js .panel[hidden] { display: none; }
+
+/* Publications and teaching */
+.entry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 32px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.entry:last-child { border-bottom: 0; }
+.when { flex: 0 0 72px; color: var(--accent); }
+.what { flex: 1 1 280px; min-width: 0; }
+.what h3 { font-size: 21px; line-height: 1.35; font-weight: 500; text-wrap: pretty; }
+.lead h3 { margin-bottom: 4px; font-size: 28px; line-height: 1.22; font-weight: 400; letter-spacing: -0.01em; }
+.lead .when, .lead .links { line-height: 34px; }
+.venue { display: inline-block; color: var(--accent); font: 500 16px/1.4 var(--sans); letter-spacing: 0; }
+.note { max-width: 62ch; margin-top: 4px; color: var(--muted); text-wrap: pretty; }
+.links { display: flex; flex-wrap: wrap; gap: 0 20px; font: 16px/28px var(--sans); }
+
+/* Projects */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(320px, 50% - 17px)), 1fr));
+  gap: 36px 32px;
+  padding-top: 24px;
+}
+.project img { width: 100%; height: 216px; margin-bottom: 14px; object-fit: cover; }
+.project h3 { font-size: 24px; line-height: 1.25; font-weight: 500; }
+.project .links { padding-top: 8px; }
+
+/* Coursework */
+/* .courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 32px 40px;
+  padding-top: 24px;
+}
+.courses h3 { margin-bottom: 8px; color: var(--accent); font-size: 21px; font-weight: 400; font-style: italic; }
+.courses ul { padding: 0; list-style: none; }
+.courses li + li { margin-top: 6px; } */
+
+.term .when { flex-basis: 120px; color: var(--accent); font-size: 19px; line-height: 1.4; font-weight: 400;}
+.term ul { padding: 0; list-style: none; }
+.term li + li { margin-top: 6px; }
+
+#panel-teaching .when { flex-basis: 120px; white-space: nowrap; }
+footer { padding-top: 32px; color: var(--muted); font: 15px/1.5 var(--sans); }

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT 1: browser tab title and search-result description -->
+  <title>[Your Name]</title>
+  <meta name="description" content="[Your Name] is a [degree] student in [field] at [University].">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<div class="page">
+
+  <header class="intro">
+    <div class="intro-text">
+      <!-- EDIT 2: name and bio -->
+      <h1>Kaden Tang</h1>
+      <p>
+        I’m a third-year at UC Berkeley studying Applied Math & Statistics, with a concentration in Economics.
+        My research explores how humans interact with AI assistants in education, advised by <a href="https://nargesnorouzi.me/">Prof. Narges Norouzi</a>.
+        More broadly, I'm passionate about applying AI and machine learning to solve problems in the social sciences.
+      </p>
+      <p>
+        Previously, I was an intern at <a href="https://www.inferlink.com/">InferLink Corporation</a>,
+        where I worked on knowledge representation and information retrieval research funded by the U.S. 
+        Navy and DARPA. 
+      </p>
+      
+      <!-- EDIT 3: contact links -->
+      <nav class="contact" aria-label="Contact">
+        <a class="button" href="kaden_tang_cv.pdf">CV</a>
+        <a href="mailto:kaden.tang1@berkeley.edu">Email</a>
+        <a href="https://github.com/kaden-tang">GitHub</a>
+        <a href="https://www.linkedin.com/in/kaden-tang-99121922a/">LinkedIn</a>
+      </nav>
+    </div>
+    <!-- EDIT 4: photo description, read aloud by screen readers -->
+    <img class="photo" src="profile.jpeg" alt="Portrait of [Your Name]" width="416" height="416">
+  </header>
+
+  <main>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-publications" aria-controls="panel-publications">Publications</button>
+      <button role="tab" id="tab-projects" aria-controls="panel-projects">Projects</button>
+      <button role="tab" id="tab-coursework" aria-controls="panel-coursework">Coursework</button>
+      <button role="tab" id="tab-teaching" aria-controls="panel-teaching">Teaching</button>
+    </div>
+
+    <!-- EDIT 5: publications. Copy a whole <article> block to add one. -->
+    <section class="panel" id="panel-publications" role="tabpanel" aria-labelledby="tab-publications">
+      <h2 class="section-title">Publications</h2>
+
+      <article class="entry">
+        <div class="when">2027</div>
+        <div class="what">
+          <h3>Across the CS Curriculum: Comparing Student Use of a Lecture-Integrated AI Learning System,
+            <span class="venue">SIGCSE</span>
+          </h3>
+          <p>Christopher Mach*, <b>Kaden Tang*</b>, Meenakshi Mittal, Narges Norouzi</p>
+        </div>
+        <div class="links"><a>In publication</a></div>
+      </article>
+
+      <article class="entry">
+        <div class="when">2026</div>
+        <div class="what">
+          <h3>The Edit is the Evaluation: What TA Revisions 
+            Reveal About AI Lecture Assistants, <span class="venue">AIED</span>
+          </h3>
+          <p>Meenakshi Mittal*, Christopher Mach*, <b>Kaden Tang*</b>, Narges Norouzi</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1007/978-3-032-29770-9_61">Paper</a></div>
+      </article>
+
+      <article class="entry">
+        <div class="when">2026</div>
+        <div class="what">
+          <h3>The Medium is the Message: How Lecture Q&A Channel Structure 
+            Shapes Student Questioning, <span class="venue">EDM</span>
+          </h3>
+          <p>Meenakshi Mittal*, <b>Kaden Tang*</b>, Christopher Mach*, Narges Norouzi</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.5281/zenodo.21039893">Paper</a></div>
+      </article>
+    </section>
+
+    <!-- EDIT 6: projects. Copy a whole <article> block to add one. -->
+    <section class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+
+        <article class="project">
+          <img src="gerrymandering-map (1).svg" alt="">
+          <h3>Gerrymandering</h3>
+          <p class="note">How would California redistricting (Prop 50) affect election outcomes?
+            Using Statewide Database election data, I compare 2024 general election outcomes
+            under pre and post-redistricting maps. Results suggest that Prop 50 would have increased
+            Democratic representation in Congress by reducing the packing of Republican voters
+            within districts.
+          </p>
+          <div class="links"><a href="https://github.com/kaden-tang/gerrymandering">GitHub</a></div>
+        </article>
+
+        <!-- <article class="project">
+          <img src="project-2.svg" alt="">
+          <h3>[Second project name]</h3>
+          <p class="note">[The question, the data you used, and what you found, in two sentences.]</p>
+          <div class="links"><a href="#">Code</a></div>
+        </article> -->
+
+      </div>
+    </section>
+
+    <!-- EDIT 7: coursework. Copy an <li> line to add a course. -->
+    <section class="panel" id="panel-coursework" role="tabpanel" aria-labelledby="tab-coursework">
+      <h2 class="section-title">Coursework</h2>
+      <article class="entry term">
+        <h3 class="when">Spring 2027</h3>
+        <ul class="what">
+          <li>STAT 153: Time Series</li>
+          <li>STAT 154: Modern Statistical Prediction & Machine Learning</li>
+          <li>ECON 141: Econometrics (Quantitative)</li>
+          <li>MATH 55: Discrete Mathematics</li>
+        </ul>
+      </article>
+
+      <article class="entry term">
+        <h3 class="when">Fall 2026</h3>
+        <ul class="what">
+          <li>STAT 133: Concepts in Computing with Data</li>
+          <li>STAT 134: Concepts of Probability</li>
+          <li>STAT 135: Concepts of Statistics</li>
+          <li>ECON 101B: Macroeconomics (Quantitative)</li>
+        </ul>
+      </article>
+
+      <article class="entry term">
+        <h3 class="when">Spring 2026</h3>
+        <ul class="what">
+          <li>MATH 128A: Numerical Analysis</li>
+          <li>MATH 185: Complex Analysis</li>
+          <li>LS 22: Sense & Sensibility & Science</li>
+        </ul>
+      </article>
+
+      <article class="entry term">
+        <h3 class="when">Fall 2025</h3>
+        <ul class="what">
+          <li>DATA C100: Principles & Techniques of Data Science</li>
+          <li>MATH 104: Real Analysis</li>
+          <li>MATH 110: Abstract Linear Algebra</li>
+          <li>MATH 113: Abstract Algebra</li>
+          <li>STAT 198: AI Safety Decal</li>
+        </ul>
+      </article>
+
+      <article class="entry term">
+        <h3 class="when">Summer 2025</h3>
+        <ul class="what">
+          <li>STAT 20: Introduction to Probability & Statistics</li>
+        </ul>
+      </article>
+
+      <article class="entry term">
+        <h3 class="when">Spring 2025</h3>
+        <ul class="what">
+          <li>CS 61B: Data Structures & Algorithms</li>
+          <li>CS 70: Discrete Mathematics & Probability Theory</li>
+          <li>MATH 54: Linear Algebra & Differential Equations</li>
+          <li>ECON 2: Introduction to Economics</li>
+        </ul>
+      </article>
+      
+      <article class="entry term">
+        <h3 class="when">Spring 2025</h3>
+        <ul class="what">
+          <li>CS 61A: Structure & Interpretation of Computer Programs</li>
+          <li>MATH 53: Multivariable Calculus</li>
+          <li>HISTORY 7A: Introduction to U.S. History</li>
+          <li>COMLIT 20C: Episodes in Literary Cultures: Literature and History</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <!-- EDIT 8: teaching. Copy a whole <article> block to add one. -->
+    <section class="panel" id="panel-teaching" role="tabpanel" aria-labelledby="tab-teaching">
+      <h2 class="section-title">Teaching</h2>
+
+      <article class="entry">
+        <div class="when">Spring 2026<br>Fall 2026</div>
+        <div class="what">
+          <h3>STAT 20: Introduction to Probability & Statistics</h3>
+          <p>Tutor, UC Berkeley</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when">Fall 2025</div>
+        <div class="what">
+          <h3>CS 70: Discrete Mathematics & Probability Theory</h3>
+          <p>Mentor, Computer Science Mentors</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- EDIT 9: date -->
+  <footer>Last updated December 2026</footer>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
